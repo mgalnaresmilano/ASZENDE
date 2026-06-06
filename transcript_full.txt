@@ -1,0 +1,1917 @@
+Vale, yo creo que ya muy bien, fenomenal. Bueno, pues muchísimas
+0:06
+gracias por vuestro tiempo. Mi nombre es Juan Fabregat, soy la persona
+0:11
+responsable de de Ascende dentro de Selfforce, ¿vale? Y de coordinar, pues
+0:16
+bueno, cualquier necesidad, cualquier duda, consulta que que pueda surgir
+0:21
+dentro de vuestra compañía y de guiaros dentro del portfolio que tenemos tan
+0:25
+amplio dentro de Selforce. Y bueno, hoy un poco ese es el caso, ¿no? Hoy teníais
+0:31
+unas necesidades que por eso mismo yo también he involucrado a Adriana Lima
+0:35
+que dejo que se presente. Hola a todos, un gusto. Bueno, como dijo
+0:42
+Juan, yo yo le sal, bueno, ya 5 años y medio. Estaba antes en la área de de
+0:48
+marketing cloud, pero me mudé a a otra área muy interesante que tenemos dentro
+0:53
+de Salesforce, que toda la área de code to sea la parte de que le llamamos de
+0:57
+revenue management aquí dentro de de salesforce y nada, encantada de
+1:01
+conoceros. Fenomenal. Pues David, os presentéis
+1:06
+vosotros. Sí. Ah, yo soy David Arrador, soy el
+1:09
+responsable de operaciones de de ascende. Llevo cerca de 24 años e en la
+1:15
+compañía y por lo tanto más o menos el tema lo tengo controladillo, sé por
+1:20
+dónde van los tiros. El el siguiente. Nosotros eh eh estamos en un momento en
+1:28
+el cual estamos instalando vuestra herramienta, estamos valorando qué RP
+1:33
+vamos a utilizar el año que viene, o sea, vamos a continuar o vamos a
+1:37
+cambiar. Eh, pero dentro de esta dinámica, lo que sí que nos hemos eh
+1:42
+este año estamos revisando, aprovechando vuestra instalación, todos los procesos,
+1:46
+sobre todo los iniciados por los troncales, que son gestión de órdenes de
+1:50
+trabajo, ventas y mantenimiento, ¿vale? y y llegamos a la parte de
+1:56
+presupuestación, ¿no? y la presupuestación, pues veníamos
+1:59
+haciéndola toda con SAP y y tenemos que empezar a mirar otras herramientas
+2:06
+porque nosotros eh por un lado queremos dar potencia a la calle, a que la
+2:11
+persona que esté en la calle en un modelo dodado pueda ejecutar
+2:15
+presupuestos, pero por otro lado también lo que estamos pensando es que hacer un
+2:21
+backofice más potente para que cubra esa necesidad de comercial
+2:28
+ocurra la necesidad de que el comercial no sea tan tan técnico, sino en un
+2:33
+momento dado pues haga una buena toma de datos y nosotros podramos proceder al
+2:38
+tema de la de la presupuestación. Claro, eh con este escenario eh lógicamente eh
+2:46
+en campo en calle eh sería vosotros los que tendríis que gestionar la parte de
+2:54
+de presupuestación. Si fuera en en en central, pues ya daría igual que fuese
+3:01
+uno u otro, ¿no? Pero consideramos que quizás el lo más adecuado es que fuera
+3:07
+sales force quien manejara el el tema de la presupuestación. A partir de ahí,
+3:11
+nosotros, ¿qué tenemos? Tenemos, bueno, eh, Félix, yo te estoy chafando todo. No
+3:15
+sé si tenías que decir algo, pero no, di, di di.
+3:18
+Vale, gracias. Tienes más labia.
+3:21
+Bueno, total que en el tema de nosotros tenemos eh cinco seis tipologías de
+3:29
+negocio. Una es el mantenimiento, ¿vale? Nosotros no dedicamos a mantener
+3:33
+ascensores y por eso hacemos tenemos unos presupuestos que son pues eh
+3:38
+asistenciales mensualmente, ¿vale? Eso se se tarifica de una manera,
+3:43
+dependiendo de la del tipo de de contrato que elijas, pues te entran
+3:47
+piezas, o no te entran, etc., etc. Ese sería un presupuesto. El otro
+3:53
+presupuesto que hacemos sería que cuando tú estás en mantenimiento con con
+3:57
+nosotros, yo voy a tu finca y pues hay un pulsador, una cerradura, algo que no
+4:02
+funciona bien. Por lo tanto, mi técnico directamente en campo te hace un
+4:06
+presupuesto para solucionar ese ese pequeño problema, por decirlo alguna
+4:11
+manera. ¿Vale? Tercer presupuesto es que tú tienes un vehículo antiguo y lo
+4:16
+quieres tunear, o sea, tú tienes un ascensor viejo y le quieres cambiar la
+4:20
+maniobra, le quieres cambiar, yo que sé, la cabina y tal. Pues ese es otro tipo
+4:25
+de negocio en el cual es una agrupación de como si fuera de muchos 20, ¿no?
+4:31
+Ah, claro, actualmente el 20 y el 50, que son negocios que no tienen sentido
+4:36
+llamarse así, pero llevan 24 años que yo lo conozco, se llama 2050, eh, tienen
+4:43
+una estructura de precios diferente. Por lo tanto, nosotros muchas veces que
+4:46
+vamos al al administrador nos encontramos que si ha ido un operario y
+4:52
+le ha hecho un presupuesto de una pequeña reparación, me lo invento, de un
+4:56
+variador, y ha ido un un técnico comercial y le ha hecho una
+5:00
+presupuestación de ese mismo variador, pero por otro negocio, al no tener la
+5:05
+misma estructura salen precios diferentes. O sea, puedes imaginarte
+5:10
+pues la reacción del administrador cuando recibe dos presupuestos de la
+5:15
+misma empresa con diferentes precios. Eso es una de las cosas que tenemos que
+5:20
+trabajar, ¿no? Al final todo aquello que impacta en el mismo cliente tiene que
+5:25
+tener la misma estructura. Luego podemos decir que un negocio es más rápido y por
+5:30
+lo tanto le cargamos no sé qué y otro es más lento y por lo tanto no hace falta
+5:34
+desplazar a los técnicos dos veces. Eso ya lo justificaremos, pero la estructura
+5:38
+de precios debería ser igual. Otro problema que tenemos es que en la
+5:42
+agrupación de, yo os lo cuento todo, ¿vale? No así os hacéis la idea del
+5:47
+escenario. La agrupación de la venta, por ejemplo, en el en pequeñas
+5:51
+reparaciones, el negocio 20 es que mi técnico vende fluorescentes, suministro
+5:57
+instalación de fluorescentes. Claro, fluorescentes hay muchos, hay de
+6:01
+diferentes medidas, hay circulares, hay LED, hay tal. Claro, eso cuando lo vende
+6:08
+y se lo firman al mes, tenemos que volver a ir allí a hacer la la toma de
+6:13
+datos de qué flores te entrega y y esa tranza luego se pierde. ¿Por qué? Porque
+6:18
+eh claro, si era un fluorescente, o sea, tú has vendido un fluorescente y yo
+6:23
+puedo servirte uno de 18, uno de 36, uno de nu, uno tal. O sea, lo que queremos
+6:28
+unificar ahí es que cada producto de venta sea un producto de compra, ¿vale?
+6:34
+Porque así una vez haces el presupuesto, yo ya sé lo que me va a venir. Yo ya
+6:40
+controlo que si mi previsión de compras más el ratio de conversión es un 30%,
+6:46
+pues a lo mejor yo necesito estocar x fluorescentes o no. Vale, pero eso
+6:52
+también queremos tenerlo presente para que cuando vayamos a hacer toda la
+6:57
+programación porque se podría hacer una carga, pero yo creo que es el momento
+7:00
+exacto de repensarse los negocios y hacerlos, alinearlos para que el cliente
+7:06
+eh se no tenga la sensación de que estamos dando byes. Vale.
+7:11
+Vale. Pues esos serían los los tres negocios que tendríamos de cara cuando
+7:17
+nosotros estamos haciendo un mantenimiento, que es el contrato de
+7:20
+mantenimiento, que puede ser ascensor o puede ser otros servicios como la
+7:24
+telefonía, que también la le la alquilamos o un tema de teleesistencia
+7:30
+que también alquilamos. Esos tres se facturan mensualmente, es una tarifa
+7:35
+concreta, es un acuerdo tal y ya está. Luego está el negocio 20, que son las
+7:40
+pequeñitas reparaciones, y el negocio 50, que son las grandes reformas dentro
+7:44
+de un ascensor que ya funciona. Es un coche en la calle que va a la ITV,
+7:48
+¿vale? Por decirlo de alguna manera, ¿vale? Y luego los tenemos los tres
+7:52
+negocios de obra. Los tres negocios de obra, que también hemos seguido con los
+7:57
+números, que lo hemos puesto 60, 70 y 80. El 70 es poner un ascensor en un en
+8:04
+un edificio. Bueno, vender vender e instalar un ascensor. No os digo nada
+8:09
+más. vender e instalar unas. Por lo tanto, es un producto que tiene una
+8:14
+configuración bastante importante, que tiene una programación bastante
+8:18
+importante, que depende del acuerdo que nosotros tenemos una empresa, una
+8:23
+fábrica eh participada, tenemos el 30% de de Pelesa. Entonces, nosotros
+8:29
+presupuestamos con los precios de fabricación que nos da Felesa. En
+8:34
+teoría, la estructura de precios debería ser
+8:38
+producto, mano de obra, estructura, o sea, qué costes de estructura tiene
+8:42
+ascender y beneficio, ¿vale? Pero no está del todo claro que a veces sea así,
+8:48
+¿vale? Porque cuando le como es un negocio que se considera de inversión,
+8:54
+lo que se hace es que se quita la parte de estructura para que no haya no haya
+8:58
+sobrepostes y se hago así, ¿vale? El negocio 60 es lo mismo que el 70. En el
+9:04
+70 vendíamos un ascensor, en el 70 vendemos un ascensor y una obra,
+9:11
+¿vale? O sea, es, por decirlo de alguna manera, un edificio nuevo de
+9:16
+construcción nueva que están levantándolo todo, nosotros llegamos y
+9:19
+ponemos el ascensor. Un edificio existente que no hay ascensor y hay que
+9:24
+construir el hueco o hay un ascensor y hay que quitar el ascensor y poner el
+9:28
+hueco nuevo para poner el ascensor, sería un todo aquel eh equipo que, o
+9:34
+sea, todo aquel ascensor que vaya con una obra lo considera. ¿Vale? Y entonces
+9:39
+aquí hay eh, por decirlo de alguna manera, cuatro partidas. la del
+9:44
+ascensor, que es el producto configurable que os he comentado antes,
+9:48
+la de la de el arquitecto, que es el que tiene que hacer el proyecto para adecuar
+9:54
+ese ascensor en ese en esa finca, la de la obra que se tiene que adaptar a la
+9:59
+obra, la necesidad de obra que nosotros tenemos que hacer para poder poner ese
+10:04
+ascensor y el plan de seguridad que es toda la seguridad que nosotros tenemos
+10:08
+que tener allí, una persona vigilando, no sé qué, no sé cuándo, para que eh la
+10:13
+gente pues ponga las medidas que tapen los huecos para que nadie se caiga, que
+10:17
+cuando llegue nadie se ponga los cascos y todas estas cosas, ¿vale? O sea,
+10:20
+dijéramos que ese así como el otro los otros productos solían ser una línea y
+10:26
+características, este suelen ser x líneas con x características y todo se
+10:31
+agrupa. Y el último negocio que es el negocio 80, este ya es el top. En este
+10:37
+vendemos de todo, ya ahí vendemos sillas, salvacaleras, eh rampas,
+10:44
+montaplatos y ahí es siempre dependemos de la valoración que están los productos
+10:49
+creados, pero siempre dependemos de la valoración de un de un fabricante,
+10:54
+¿vale? Tenemos algunos que sí que los tenemos homologados y los tenemos
+10:59
+estructurados, parametrizados y configurados, pero la gran mayoría no.
+11:03
+¿Vale? Y este es el batiburrillo que tenemos ahí de cositas.
+11:11
+Bueno, nos has contado muchísimo, David, gracias. O sea,
+11:16
+sí, yo creo que has respondido a casi al menos un 40% de mis preguntas, ahora
+11:22
+tengo el otro 60. No sé si si queréis dar algún contexto más también dejará
+11:27
+que Félix pueda compartir algo o si voy disparando preguntas por aclarar un par
+11:32
+de cosas. ¿Cómo lo veis? Yo si queréis os puedo enseñar cómo se cómo se hace
+11:35
+los presupuestos ahora mismo en el RP para que veáis cómo va a ser un negocio.
+11:40
+Estaría muy bien. Perdón. Buenos días, Félix. ¿Te vas a
+11:44
+centrar en el negocio de los de nuevos ascensores o o qué tipo de presupuesto
+11:50
+nos vas a hacer? Cualquiera, o sea, puedo hacer todos, o
+11:53
+sea, porque al fin y al cabo son rápid es demostrar difíciles que explicar. Yo
+11:57
+yo creo yo creo que al final, perdona, mano, e cuan más complejo sea, mejor
+12:03
+para nosotros verlo, o sea, si puedes enseñarnos el más complejo que tengas,
+12:08
+mejor. Bueno, que se que se nos puede enseñar
+12:11
+la la todas las todo lo que tienen perfecto. Eh,
+12:15
+como complejo, como complejo es el del ascensor.
+12:18
+Claro. Realmente como eh
+12:22
+negocio que más queremos potenciar sería el negocio de la de la reforma del
+12:27
+ascensor, o sea, el que más se vende, el que mejor tenemos es la parte del
+12:32
+mantenimiento, la parte la pequeña reparación en la otra. Piensa que en el
+12:37
+en la complejidad del ascensor, que muchas veces en el negocio 70 en poner
+12:42
+un ascensor en una obra nueva que es una inversión, eh, estamos por decir, "Oye,
+12:47
+no queremos invertir en esto, ¿sabes? Porque para poner dinero casi no." Pero
+12:51
+bueno, que te enseñe sobre todo el 60, ¿no? Fé 60 que ya lleva los dos, ¿vale?
+12:57
+Y creo que el 50 sería interesante. Vale,
+13:01
+antes de ir más ahí, mientras Félix se prepara por hacer aquí un followup,
+13:05
+David, de lo que comentas tú, eh, que a mí me interesa la la porcentaje del
+13:10
+negocio que tenéis hoy en día, entiendo que viene entonces mayoritariamente de
+13:14
+mantenimiento y no de instalaciones nuevas, ¿verdad?
+13:16
+El fuore nuestro es el mantenimiento. Vale, pero esta parte de los ascensores,
+13:21
+¿sigue siendo importante o no? Porque decías que estás invirtiendo más de lo
+13:24
+que estás nosotros. Eh, a ver, si si por ejemplo te hablo de cifras grandes,
+13:30
+¿vale? Eh, si nosotros el año pasado facturamos 52 millones, 12 eran de estos
+13:36
+tres negocios. O sea, no podemos decir no lo vamos a hacer, son 12, pero sí que
+13:42
+realmente es un una parte que que queremos seguir. O sea, por ejemplo, el
+13:47
+negocio 60 con la obra, pues no es un negocio deficitario, no ganamos todo lo
+13:52
+que nos gustaría, pero bueno, genera beneficio. El 80 bien trabajado, genera
+13:57
+beneficio. El 70 es el único en el cual invertimos dinero, pero también estamos
+14:02
+en dinámicas de comprar empresas que tienes que invertir dinero en un
+14:06
+ascensor. Al final perfecto.
+14:12
+Una un un perdona, Adriana, aprovechamos que Manuel se conecte un poquito más
+14:16
+tarde, que se presente también que no lo hemos hecho.
+14:20
+No pasa nada. Sí, ¿verdad?
+14:22
+Perdón que llega un poquito tarde. Pues nada, yo soy Manu Glares. Yo estoy yo
+14:27
+trabajo con Adriana, pero desde la parte más técnica. E soy Solutions Engineer de
+14:34
+la parte de Revenue Cloud, que es la parte de Sales Force, la solución de
+14:38
+Sales Force, que os dará la posibilidad de de
+14:42
+solucionar todo este tema de presupuestos, qu to cash y todo el
+14:45
+revenue cloud dentro de SF. Perdón, Adriana. Ya está. ¿Quéas hacer
+14:53
+una pregunta? ¿Estás en Mut?
+15:00
+Perdón que pensaba que le había dado. Ah, perdón, David, que que solo por por
+15:05
+ver si lo entendí y todo. Entiendo que la venta de servicios adicionales en
+15:10
+contratos existentes es lo que vosotros llamáis esta parte de mantenimiento con,
+15:16
+o sea, con reparaciones, ¿no? O sea, la parte cuando ya hay que ir ahí, ver si
+15:20
+algo falló. O puede pasar que vendéis algo y que luego vendéis algo encima
+15:26
+luego pasado una semana, un mes, dos, lo que sea. Nosotros al final te vendemos
+15:31
+un servicio. Tú como como unidad de propietario que tenga un ascensor está
+15:36
+obligada por ley a tener un mantenimiento con con una empresa de
+15:39
+ascensor. ¿Vale? Entonces, nuestro nuestro cores es el mantener tu ascensor
+15:45
+dentro del contrato de mantenimiento. Hay hay comunidades que no lo negocian
+15:48
+con un con un semiriesgo, un todo riesgo que te entran piezas más menos y tal,
+15:53
+pero nuestro nuestro servicio es ir cada mes allí, revisar que tu ascensor a
+15:59
+nivel de seguridades está bien, que a nivel de componentes está bien y si todo
+16:03
+está bien, yo no te vendo nada más. Si no está bien, te hago un presupuesto que
+16:08
+depende si son piezas pequeñas, es lo que llamamos negocio 20 y yo te
+16:12
+presupuesto, pues te voy a cambiar este botoncito, te voy a cambiar la mirilla
+16:16
+de la puerta o esta rozadera o lo que sea. Si no está, si la cosa es más
+16:21
+grave, por ejemplo, pues hace un ruido porque el motor es muy antiguo, ¿vale?
+16:25
+Pues esto es como cuando llevas el el el coche al taller o te cambian aceite o te
+16:29
+ponen eh cuatro cositas o te hacen punta culata que te ponen mirando para cuenca.
+16:34
+O sea, eh es es esa parte, ¿no? Es decir, una preparación o otra pequeña o
+16:39
+o una grande. Esos son negocios aparte que se facturan aparte del
+16:43
+mantenimiento. Y es lo que hablábamos antes de de que hay piececitas pequeñas
+16:49
+que están en los dos sitios y nos generan ruido de cara a una estad,
+16:53
+¿vale? Por ejemplo, cuando vendo un 60, un 70, un 80, que son instalaciones de
+16:59
+productos nuevos, después de eso y antes de ponerlo en marcha le vendo un
+17:04
+contrato de mantenimiento. Igualmente, yo creo que, espera, espera,
+17:09
+creo que va a estar bien por otro lado, o sea, puede ser que hagas un
+17:11
+presupuesto, lo contrate el cliente y cuando se empiece la obra nos demos
+17:14
+cuenta de que ha habido un fallo o bien el fallo del presupuesto porque no hemos
+17:18
+equivocado. Exacto. O bien ha habido, por ejemplo,
+17:20
+en el caso de obra que cuando empezamos a picar una pared encontramos un vicio,
+17:23
+un vicio oculto que no teníamos contemplado y eso nos genera un problema
+17:26
+que lo que tenemos de control de esos de va a gestionarlo
+17:32
+ya a eso iba, o sea, si había el caso que había ampliaciones o modificaciones
+17:36
+de contrato que serían vigentes. Sí, eso a eso no lo tenemos bien resuelto.
+17:40
+Le le metemos un anexo que va que va colgado ahí, pero no está bien
+17:47
+resuelto. O sea, sí que sí que sucede tanto puede ser a más o como puede ser a
+17:52
+menos, ¿eh? O sea, podemos venderte un ascensor que le hemos previsto que van a
+17:56
+ir unas puertas de unas medidas y esas puertas no caben y tenemos que poner
+18:00
+unas más pequeñas o la cabina, el espacio de la cabina no cabe lo tenemos
+18:04
+y entonces tanto en un caso como en un otro que tenemos que hacer un tipo un
+18:09
+tipo anexo en el cual eh ajuste las características y ajuste el precio.
+18:15
+Hemos contemplado una formación también que poner poner un importe y fuera. No
+18:18
+tiene más porque no se puede presupuestar como tal.
+18:22
+Imagino que sea bastante complicado luego manejarlo. Bueno, Féis, te dejo
+18:26
+presentarlo y luego ya hago mis preguntas todas al final o mientras
+18:29
+vamos. Vale, vamos a intentar compartir que creo que no compartió nunca compartí
+18:33
+pantalla. A ver, no sé cuál está que está compartiendo
+18:39
+ventana. Vale, nada aquí. Eh, esto compartir.
+18:46
+Vale, ya vemos. Sí, vale. Bien, ahora voy a hacer un
+18:50
+presupuesto. Un 60. Vale, que estamos eso es instalar un ascensor y hacer obra
+18:56
+porque estamos sustituyendo un existente o estamos instalando en un edificios
+18:59
+actual una que ya viviendo.
+19:03
+Esto es esto es en SAP, ¿no? Sí, vale.
+19:06
+Vale. Entonces estamos haciendo, o sea, poniendo un ascensor sitio existente que
+19:11
+no tiene ascensor. Vale, pues aquí le pongo, bueno, pongo el cliente.
+19:17
+Tenemos un tenemos un material que es tenemos cuatro o cinco productos de
+19:21
+ascensores que son el segundo tipo de ascensor.
+19:25
+Ponemos el ascensor, poner el ascensor y entonces me salta la pantalla de
+19:29
+configuración. Aquí configuro todas las características que que necesito, ¿vale?
+19:33
+Y empiezo a configurarlo. Digo que el fabricante es Felesa, que esto me daría
+19:38
+unos precios u otros. la provincia de instalación porque según
+19:42
+la provincia tienes un recargo de transporte
+19:45
+tipo edificio, el tipo de obra que esto necesita después para hacer variciones,
+19:49
+tipo de ascensor, el subtipo de ascensor es un tipo que son un GRL, pero los GRL
+19:54
+tienen una una serie de de productos tipo GRL es es como decir vamos a hacer
+20:00
+un símil diferente. Esto imagínate que eso es estamos que CRL es un Citroen y
+20:04
+aquí tendríamos el C1, el C2, C3, C4, C5 para hacer un simil que no es
+20:08
+exactamente eso, pero bueno, es igual. Después una carga que esto me da una
+20:12
+calcula número de personas, hacimos un número de paradas y esto me recuerda me
+20:16
+recalcula un número o los metros de recorrido. Después esto tiene unas
+20:22
+características de que te da según valencia, velocidad, potencia de
+20:26
+potencia, calculate
+20:30
+un unas características mínimas y aquí tienes que ponerlo qué tipo que más
+20:34
+cabina tienes, o sea, el habitáculo del ascensor en sí
+20:38
+y est y me ha informado unas caraísticas
+20:42
+por por defecto, por ejemplo, si tiene tamaño de puertas, cantidad de puertas y
+20:47
+tú puedes cambiar la diabetic no tengo no tengo dos puertas, sino tengo tres
+20:51
+Porque hay una parada que es diferente y tengo tantas y tengo a ver de aquí cinco
+20:56
+con cuatro puertas de rellano porque hay una una parada que he puesto no tiene
+21:00
+puerta, por ejemplo, eh, que es bastante característica aquí
+21:05
+pues aquí diferentes características que vas poniendo
+21:10
+extras, etcétera. Para atrás esto me ha dado un precio. Ahora vamos a explicar
+21:16
+en condiciones, la estructura de cálculo del precio. tiene un precio,
+21:20
+un precio aquí, aquí es el precio base del ascensor. He comprado he dicho que
+21:25
+tenía un modelo GRL de C de C parad 450 kg, me ha dado un precio base y después
+21:31
+empieza a sumar las precios por las características que hemos puesto.
+21:36
+Esto me da un precio a base de materiales de tanto.
+21:40
+Después, como este hemos puesto un ascensor que el hemos contado que el
+21:44
+fabricante tiene un descuento, le aplicamos el descuento aplicado según el
+21:48
+tipo de producto, tiene un descuento u otro
+21:51
+y fabricantes que no tienen, pues no tendría descuento. Después tenemos unos
+21:56
+unos precios que son variabl que son manuales que son puede ser modificables.
+22:00
+Un coste de una inspección inicial que es una cuando pones un ascensor tienes
+22:03
+que hacer una inspección como una ITV de coche y el recurso un cálculo recurso
+22:07
+preventivo porque es es un tema de recursos preventivos o gente que realci
+22:14
+es eh seguir las calidad de prevención y después un par de de cláusulas de de
+22:20
+incrementos de transporte. Después pone aplica unos un cálculo de cuánto subirá
+22:26
+el montaje del equipo y eso te da el coste de producto que es
+22:31
+el costado de producto que es el coste material más el coste mano de mano mano
+22:34
+de obras. Entonces este es el coste del producto, lo cual se aplica un
+22:36
+incremento de estructura que en obra nueva tenemos puesto que cero. Una
+22:40
+aplicación de margen que en este caso es un 15% que puede depende del negocio es
+22:44
+un fijo o puede ser un variable por ejemplo el 50 depende si haces un
+22:47
+presupuesto de 50 € te aplica un margen de 95%. Si hac ese presupuesto de 50,000
+22:52
+€ pues el margen es de 15%. Hm. Y eso te da te da un precio total aquí
+22:58
+para para la simplificación del usuario, pues le hemos puesto aquí que diga que
+23:03
+el importe es de cambia el importe de una forma más fácil. Ya está.
+23:07
+Y después tiene un un recargo antes de seguir porque para que no se
+23:12
+nos pase la duda que tengo, por favor. Eh, toda esta configuración
+23:17
+es inteligente, o sea, tiene reglas establecidas dentro del SAP. Es decir,
+23:22
+si eliges una cosa, no puedes elegir otra. si eliges un una característica,
+23:26
+hay características que no son compatibles con otra, etcétera,
+23:29
+etcétera. Todo eso va guiando. H y resumiendo, el comercial no puede elegir
+23:35
+o configurar un ascensor inexistente que no se pueda construir, ¿no?
+23:40
+Exacto. Vale. Vale. Y después hay una algunas
+23:43
+tarifas más, aplicaciones más que por ejemplo están en, ¿cómo se llama este?
+23:48
+Un recargo que es el de la eta, que este no tiene porque no lación.
+23:53
+¿Dónde está? Este, ¿qué es? ¿Qué aplicaría? Esto no
+24:00
+sería que aplicaría un recargo para si tiene un administrador.
+24:04
+Esto sería Felix una
+24:07
+pregunta aquí. Ah, la parte del Imagino que los comerciales entonces se tengan
+24:13
+que salir de sales o lo que sea, venir a SAP y construir la oferta aquí, ¿no?
+24:19
+Eh, dos dudas. Entonces, la primera es cuánto les lleva normalmente a
+24:25
+configurar algo así, cuán de complejo sienten que que es y si hay o no errores
+24:31
+que a veces pasen en estas configuraciones.
+24:34
+Sí, claro, errores hay porque no es fácil entender lo que estás
+24:39
+presupuestando. A veces ponemos a qui que se
+24:43
+presupuesten comerciales que están acostumbrados a vender abichuelas, por
+24:46
+decirlo así. Las bichuelas son 3 kg y después aquí estamos vendiendo
+24:50
+bichuelas. Aquí estamos vendiendo ascensores que tienen unas
+24:52
+características y ascensores. A lo mejor en obra nueva lo que es más más flota
+24:56
+caballo rein, pero cuando entras en tema de reformas en el 50 es ya más complejo
+25:00
+porque ahí al nivel de no de vendo un ascensor que tiene que es una tecnología
+25:05
+que es superbaja más o menos tiene un un ámbito de conocimiento X mayor que
+25:12
+que ejemplo pero ya entra a las reparaciones el de conocimiento es mayor
+25:16
+y además las limitaciones propias de que no puedo que no puedo hacer tipo de
+25:21
+validaciones que no puede hacer el RP que no Entonces esa se la come. Por
+25:24
+ejemplo, si tú informas una característica que necesaria se la come.
+25:27
+La cosa informes un valor una característica y que esa característica
+25:30
+el valor sea erróneo. Entonces te dice no podemos configurar que diga que no.
+25:33
+Este error está mal. Se me ha puesto 450 kg y tiene 300 de un error. Si no me
+25:37
+pones kilos me lo com patatán. Vale,
+25:41
+vale. Y y tenéis y tenéis algún equipo o fasa que alguien venga a chequear
+25:49
+los presupuestos que han creado los comerciales para ver si hay estos
+25:52
+errores o no o totalmente ellos lo crían y aunque vaya con errores se lo mandan a
+25:56
+los clientes. Exacto.
+25:59
+Vale. piensa que que es muy complicado,
+26:02
+Adriana, cumplir, o sea, tener controlado todos los todas las variantes
+26:08
+de los ascensores. Entonces, nosotros muchas veces lo que hacemos es solo el
+26:13
+producto estándar, la persona que hace presupuesto, porque este backoffice sí
+26:17
+que es especializado, eh la persona que hace presupuestos sí que debería eh
+26:23
+conocer si es un producto estándar o si es un producto eh especial. Y si es un
+26:29
+producto especial, tiene que pedir valoración al al fabricante.
+26:34
+Pero pero ¿cómo funciona entonces? Porque me estás hablando de alguien en
+26:38
+el backoffice que hace las propuestas. ¿Cómo es la relación comercial?
+26:43
+Backoffice y luego mandar el contrato en este caso hay una visita de hay una
+26:50
+visita obra, ¿vale? una visita de de toma de datos comercial en el cual el
+26:55
+comercial si es un una obra tiene que medir lo los huecos, tiene que medir las
+27:01
+alturas y tiene que ir a ingeniería que le dice que con eso con ese espacio y
+27:06
+ese y ese tipo de de obra le cabe este tipo de ascensor,
+27:13
+¿vale? Es con ese tipo de ascensor backofice hace el presupuesto.
+27:19
+Realmente es técnico comercial hace la visita, pasa datos a ingeniería,
+27:25
+ingeniería define el equipo que se tiene que montar allí, ¿vale? Y se lo da a
+27:31
+backofice para que lo para que lo solicite o lo o lo presupueste.
+27:37
+Incluso pueden presupu, o sea, la solicitud a fábrica de precio se lo
+27:41
+puede hacer incluso ingeniería. Es cuando es muy especial es ingeniería
+27:45
+quien habla con la ingeniería de fábrica.
+27:49
+Entonces, en ese caso, ¿por qué entra el comercial a SAP para ver esto si luego
+27:53
+al final no es el quien lo va a montar por tener una idea o o esto es como como
+27:58
+si si fuera el form de los requisitos? Porque es eso es un eso lo que David es
+28:03
+es un flujo completo, pero muchas veces si el ascensor ya es normal, o sea, hay
+28:09
+comerciales que están habilitados para hacer ellos mismos los presupuestos y
+28:13
+ellos mismos se lo presupuestan y y ya lo ya lo hacen y pues hay comerciales
+28:17
+que no no no está habilitados en ningún caso para hacer el presupuesto, pero lo
+28:21
+que hacen es hacer una solicitud de backofice y backofice si ve que hacen
+28:24
+normal no pasa por ingeniería, lo hacen directamente.
+28:26
+servici. Vale,
+28:37
+gracias, puedes seguir, perdón. Vale, ahora voy a hacer el caso. Ahora voy a
+28:42
+poner hemos hecho como el ascenso y el la obra caso de obra pues aquí tienen
+28:48
+unas unas diferenciaciones ejemplo indican
+28:52
+tienita foso si aquí esto sustituir elador asistente que hay sustitución de
+28:56
+puertas o sin puertas estructura estructura no tiene que ver con el costo
+29:00
+de estructura esto es que necesita una estructura mecánica metálica eh la
+29:05
+instalación del ascensor. Después esto se necesita una obra de obras de hacer
+29:09
+obras de picar hacia abajo y otros comerciales. Por ejemplo, me
+29:13
+pongo que no necesit foso fosoido. Vale, me sale aquí para que informe las
+29:21
+características que necesitará el foso tipo foso fondo estándar muro de obra.
+29:25
+Le pongo que las medidas de un foso algo son foso de 12 con 50. Por ejemplo,
+29:33
+aquí a aquí me ha saltado una validación diciéndome que que este aquí los valores
+29:39
+de foo no cuatro o claro puesto 1200 m o sea
+29:47
+está diciendo aquí que donde voy yo con 4200 met no me acordaba que esto era por
+29:50
+metros a
+29:58
+Metro bien. Vale.
+30:03
+Y ya está. Pues alguno que hay alguno que me acuerdo
+30:11
+este puertas.
+30:24
+más o menos lo mismo. Puedo vale aquí para ayudarles cara
+30:40
+hacer un dibujito de cara sacar cuál sea cara a cara cada cara. Esto es una un
+30:44
+apaño para verlo pues viesen a que nos haríamos estas preguntas cada cada vez
+30:48
+cada pusimos unas características de configurador que no son editables
+30:53
+h que supiesen pues esto esto da las características da
+30:58
+y da un precio que sigue la misma estructura de precio.
+31:02
+Única diferencia cambia algunas cosas por aquí que son dos editables los
+31:06
+precios porque puede ser yo he hecho una valorización de esto. Yo hecho un
+31:09
+cálculo que son 15 € pero después al final pasa un constructor y el
+31:12
+constructor te dice que no, que los 15 son 23 y tú puedas me cambias y no
+31:19
+fabricante. Perdona, me resulta
+31:23
+curioso lo así de sencillo. ¿Puedes cambiar tú un precio de algo tan
+31:27
+importante? Estásido que claro esto sí porque es un
+31:33
+precio que realmente tú estás haciendo una valoración pero nosotros no somos
+31:36
+que que depende de un constructor Manuel esta esto viene dado, o sea,
+31:42
+nosotros ponemos aquí las características pero hay un constructor
+31:46
+que nos tiene que dar los precios. Por lo tanto, nosotros no calculamos. Si que
+31:49
+hay un cálculo aquí, será porque hay un foso muy concreto que se calcula y tal,
+31:55
+pero normalmente este esto lo que hace es que le pedimos la valoración a un
+31:58
+constructor. Entonces, lo que viene lo ponemos aquí.
+32:02
+Vale. Y hay casos y hay casos que nosotros
+32:05
+puede tener una evaluación de de 10 puntos que hemos visto aquí,
+32:09
+¿vale? Aquí tienes opción de puertas, de no sé qué, no sé cuánto, pero puede ser
+32:13
+que tengas que me lo invento ya tengas que [ __ ] como vas a hacer obras, tengas
+32:17
+que hacer para llegar el ascensor, tienes que hacer una rampa para llegar
+32:21
+hasta una rampa para para los vecinos para que
+32:24
+lleguen al ascensor. Tienes que hacer el cálculo de la rampa y no sé qué.
+32:26
+Entonces otro dice el paleta porque digas, no, pero la
+32:30
+rampa la tengo que poner por aquí, no sé qué. Ya,
+32:32
+o sea, por esos precios en este caso están libres, igual que en el otro
+32:37
+hay algún precio que es libre, porque también depende de que puede ser que
+32:40
+cambie, por ejemplo, conso preventivo al final estás contratando a un recurso
+32:43
+preventivo. Tú tienes unos cálculos establecidos de esto me suele costar
+32:46
+tanto, pero la verdad tienes que hacer unas eh antes de de programas el
+32:50
+presupuesto, mirarás mirarás cómo está el mercado y dices, "No, es que ahora
+32:53
+mismo solo puedo contratar a recurso preventivo PP y PP sobra 15 por haber de
+32:58
+850 y tiene que [ __ ] y poner 1500." El mantenimiento preventivo no lo no lo
+33:02
+tenéis. No es no no no mantenimiento preventivo,
+33:05
+recurso preventivo. Esa es la persona que chequea que la
+33:09
+estás que estás la obra la estás haciendo según según las normativas la
+33:13
+normativa y eso lo tiene que hacer un externo.
+33:15
+Eso lo hace una persona. Claro. O sea, por obligación hay que tiene que
+33:19
+haber un preventivo, un recurso. Un recurso
+33:21
+que si no está el el tema es que si no pones un externo tienes que [ __ ] un
+33:25
+operario tuyo que solo se dedique a mirar en vez de a trabajar. Entonces,
+33:30
+por eso contratamos un externo sale más barato. Vale.
+33:34
+Exacto. Ah,
+33:37
+siempre hay algunos importes que son necesitables.
+33:43
+Después tendríamos el el ¿Cómo se llama esto? Que no me acuerdo.
+33:50
+Coches, el otro eh dirección de Felix dirección de obra.
+33:56
+En la parte toda esta que estás creando el presupuesto en algún momento, o sea,
+34:00
+¿cómo gestionáis descuentos? ¿A qué te gestionar descuentos? El
+34:06
+descuento es manual. No aplicamos, no aplicamos descuento por cliente.
+34:10
+No aplicáis descuento por cliente. Lo aplicáis manualmente, pero el comercial,
+34:13
+por ejemplo, tiene una guía de cuánto puede descontar, cuánto no. Hay un flujo
+34:18
+de aprobaciones, si des cuenta, arriba de
+34:20
+Sí, hay un hay un flujo de aprobaciones que no no se gestiona dentro del
+34:25
+presupuesto sino hora de imprimir el imprimir avanzar el presupuesto. Hace un
+34:29
+cálculo que te va haciendo una ciertas validaciones y si se tiene que
+34:34
+actualizar o no. Vale, aquí esta es la parte de dirección
+34:39
+de obra que aquí lo que tenemos, pero dentro de dentro de SAP o fuera
+34:44
+no dentro de SAP, ¿vale? después de que esté todo creado.
+34:48
+Exacto. Vale. Aquí la parte de coordinación de
+34:52
+obra que aquí dices que es un proyecto proyecto que al arquitecto y aquí un
+34:57
+tema de subvenciones que es que eso tiene unos costes asociados y la
+35:02
+provincia como siempre porque depende que ya tienes un y te hace un cálculo
+35:09
+vale ya está este sencillo. Y después tenemos porque no tenemos como otra
+35:12
+forma, si tenemos que aplicar intereses a la aplicación. Nosotros hacemos
+35:18
+intereses. Si nosotros somos el que decimos que
+35:22
+vamos a hacer una y tenemos que calcular, vamos a
+35:26
+aplicarle interés a la operación porque va facturado en 36 meses, pues nosotros
+35:31
+le aplicamos que si los intereses los gestionamos nosotros, pues entonces no
+35:37
+lo hace por una operación no lo hace por la operación bancaria. Nosotros le
+35:41
+ponemos un importe que hacemos el cálculo es es manual.
+35:45
+Sí. A la hora de impresión es donde te dice
+35:48
+cuál serían los importes reales según los lo que una tabla de valores y la de
+35:53
+la administración cuánto va a dar de alta el presupuesto y seentan por
+35:57
+intereses lo que dicen, ¿vale? ¿Cuál es el importe total que va que va a pagar
+36:00
+el cliente? Tanto podemos calcular realmente cuántos cuánto sería el
+36:03
+importe que manualmente de intereses. Es un poco arcaico porque no es que no hay
+36:07
+otra forma. Te pregunto ahí en la pantalla inicial donde están los las
+36:12
+cuatro líneas. Sí, aquí el comercial eh cuando empieza a construir este
+36:17
+presupuesto tiene que que saber tiene que empezar a picar estas cuatro
+36:23
+conceptos tienes que tenerlos claros. O sea, no hay una guía para que el
+36:26
+comercial le diga, tiene que tenerlo claro, tiene que saber
+36:30
+cómo hacer esto y la y los conceptos clave.
+36:34
+Claro, en el RP el que presupuestas sabe lo que está
+36:37
+presupuestando. Sí, sí, claro. O sea, pero que por eso
+36:39
+digo que no todo el comercial puede al final hacer esto porque no todos tienen
+36:44
+el certificado de cómo crear un presupuesto aquí dentro, que esto no es
+36:48
+una herramienta que guíe fácilmente a un usuario que acaba de llegar nuevo a
+36:53
+vuestro equipo comercial, ¿entiendes? Sí, sí.
+36:57
+Vale, pero tampoco el producto que son cosas
+37:00
+que puedas poner a cualquiera a venderlo,
+37:02
+¿no? Eso está claro. Este aún que Soanueva tiene una porque
+37:06
+digo que conocimiento es más eh aunque amplio es es más limit es es menos
+37:11
+amplio si vas a hacer las reparaciones es aún mucho mayor
+37:14
+porque ahí ya tienes que porque ahí está ya tienes que dar un conocimiento más
+37:17
+técnico de de lo que estás reparando. Los comerciales de reparaciones tienen
+37:22
+mucho conocimiento técnico. Es que realmente la mayoría de los presupuestos
+37:26
+de reparaciones, es cierto, que sean de cosas muy sencillas, los hacen los lo
+37:30
+hacen personal técnico. Ya vale. Eh, vale. Pues esto tendrías el
+37:38
+presupuesto. Grabo me está diciendo que me falta
+37:41
+campaña. Ten forma la campaña. ¿Dónde está?
+37:46
+Ahí tiene sus reglas. No te deja crearlo todavía porque necesitas la campaña.
+37:50
+Sí, sí, exacto. Está puesto obligatorio. Y aquí campos de fechas y no sé qué,
+37:53
+pero bueno, eso sí que me falta me falta se incluir
+37:58
+porcentaje administrador entre menos intereses. Vale, que he puesto.
+38:03
+Espera, espera, voy a ver aquí en diferentes
+38:09
+eh voy a quitar esa línea que he puesto
+38:13
+manual antes porque me va a dar por saco.
+38:17
+¿Dónde está esta? La borro está grabando un poquito porque está
+38:29
+haciendo unas cualciones que de a qué zona le tocaría.
+38:33
+Esto con se force cambia, no tiene que hacer los SAP que empieza a jugar la
+38:36
+dirección que puesto donde geolocalizado como tal que zona es aquí ya lo
+38:39
+calcularía como está haciendo el presupuesto actual
+38:46
+tiene que comprobar que primero baj localización del equipo y comparar con
+38:48
+los equipos actuales cuál es el equipo más cercano para ver a qué zona a qué
+38:51
+zona corresponde pues tarda un poquito Esto se forma por polígonos, no
+39:07
+comparando con el resto de equipos. ¿Qué polígono estoy? Aquí en este punto
+39:12
+porque aquí tarda 3 horas en se for nada tarda es que tarda
+39:24
+bastante rño para esperar que para mientras esto carga
+39:31
+ya está no no no he cambiado pantalla
+39:35
+bueno mientras esto carga os preguntos sacando cosas aquí. Bueno, aquí me dice
+39:42
+cosas intereses.
+39:48
+por interese. Sí, porque ahora tengo sí tengo por ponerlo es complicado.
+39:55
+Tenía que hacer el plan modificar el plan, decir que la plan
+39:58
+como ya modificar vale ahora el presupuesto
+40:04
+adicionales B pues eh me ha hecho cálculo aquí me ha
+40:08
+hecho un cálculo de de si está autorizado. dice que está pendiente por
+40:11
+un por un motivo que de CL que memoria obviamente no sé lo que significa porque
+40:15
+es un presupuesto nuevo y como es un presupuesto nuevo por definición se
+40:18
+tiene que validar pone C por cambio de cliente porque es el primer cliente
+40:22
+bueno en estos presupuestos no existe evaluaciones no se hacen así se hacen de
+40:26
+otra forma depende del depende del negocio se hacen de una forma u otra
+40:31
+vale si ahora me vo a 21 voy a p 50 que esta sería una reparación
+40:40
+Aquí tengo para obligatorio un equipo, ¿vale?
+40:48
+Y aquí selecciona los materiales. Aquí tenemos varios materiales. Iluminación
+40:51
+es un un producto para vender iluminaciones gratis, o sea, gratis para
+40:54
+el cliente. Es un producto, es una venta, es un un detalle comercial, por
+40:58
+decir, que es calcula unos unos costes y le dices al cliente que se va a estar un
+41:03
+pero que a cambio de tenerlo gratis se tiene que estar entre tres o 5 años con
+41:06
+nosotros. Tú lo seleccionas de tres o 5 años y en la en los contratos pues te
+41:10
+sale tiene que estar tres o 5 años y y sale y calcular los costes y después le
+41:14
+pone un documento comercial de 100%. interésesentado. Estos estos productos
+41:18
+están fuera. Esto es un apaño para limpieza de instalaciones. Esto es un
+41:21
+producto en pruebas. Tenemos el eh y tenemos aquí estos estosamente tenemos
+41:25
+estos estos teléfonos estos esto para vender
+41:30
+telefonía apagando, que sería como no, perdona, para poner un teléfono gratis
+41:33
+igual que la iluminación y tenemos el de estos tres productos que son estos dos
+41:37
+para puertas automáticas y este para ascensores, o sea, ascensores, que es
+41:42
+más que tiene más chicha. Esto funciona más o menos igual. Hacemos
+41:47
+unos valores que tenemos que poner obligatorios que está parado no está
+41:50
+parado el ascensor. Y aquí dices que se voy a cambiarle el grupo la la polea
+41:54
+ciertas características como digo que voy a sustir el ascensor.
+41:58
+Se me abre las características que tengo que informar de ascensor de sustitución
+42:03
+que voy a estoy sustituyendo el el sistema de transaccionada,
+42:09
+¿dónde está la la máquina abajo? ¿Alguna pregunta conceptual que yo
+42:13
+tengo? porque no conozco el negocio. Estos mantenimientos que hacéis
+42:19
+ascensores pueden ser vuestros vuestros ascensores que habéis que habéis puesto
+42:23
+vosotros o también que no habéis puesto vosotros, ¿no?
+42:27
+¿Qué porcentaje hay que no hayáis puesto que vosotros hagáis mantenimiento, pero
+42:31
+no hayáis puesto vosotros? No lo sé, pero si
+42:36
+me lo tengo yo no lo sé. No tengo sé un orden de la mayoría no son la
+42:41
+mayoría. La mayoría son vuestros ascensores, ¿no?
+42:48
+No sabes, no, Félix, no es que es indistinto realmente
+42:54
+es indistinto, ¿ya? O sea, eh hacéis mantenimiento ascensores vuestros, no
+42:59
+vuestros, sin actores ascensores, al final un ascensores.
+43:01
+Nosotros nosotros eh tenemos un porcentaje que estará rondando el 30% de
+43:07
+ascensores nuestros, pero el resto eh son de las competencias del quien lo
+43:12
+haya podido [ __ ] o sea, que lo haya montado, ¿no? No, ahora no. Antes sí que
+43:17
+hubo antes del 2008 nosotros nos dedicábamos a mantener solo los
+43:20
+ascensores que notábamos nosotros a raíz de la crisis del sector de de la
+43:26
+construcción. Eh, nos tuvimos que reinventar y mantener de todo tipo y
+43:31
+ahora somos multimarca. Es un es diferente. Sí que es cierto que cuando
+43:35
+colocamos intentamos colocar un ascensor de un proveedor homologado nuestro con
+43:40
+nuestra maniobra, que eso sí que lo eso sí que es eh importante para nosotros. A
+43:46
+partir de ahí, luego pues el ascensor que haya en tu casa lo podemos llevar
+43:50
+sin ningún problema. ¿Vale? multimarca, no hay ningún tipo de
+43:55
+ascensor que vosotros no hagáis mantenimiento ni nada, o sea, lo hacéis
+43:58
+todo. Como no sea uno muy novedoso, que la
+44:01
+cosa es que no sabe no saben ni los que lo han creado cómo se mantiene, ahí no
+44:06
+nos meteríamos, pero al poco tiempo ya todo el mundo sabe cómo cómo se utiliza,
+44:11
+eh, todo el mundo vende piezas para que nadie desmonte eh cuadros de maniobra y
+44:16
+por lo tanto si podemos llevar cualquier cualquier cosa.
+44:19
+Sí, más o menos un tercio que ha dicho David. Vale, vale. Y estas estos
+44:23
+mantenimientos sueleis cerrar los 3 5 años son medio largo plazo.
+44:28
+Metes como como de uno a tres. A partir de tres se puede considerar músico.
+44:36
+Sí que podías manterlo a más años, pero particulares entre uno y tres.
+44:40
+Vale, vale.
+44:51
+Ya que he puesto una sustitución, pues se me haría el cálculo
+44:56
+de una sustitución los que está vacío
+45:04
+está vacío, pero si digo que en dos de rellano le quiero hacer una sustitución
+45:08
+de sustitución de puertas rellanos de puerta de rellano, o sea, las puertas
+45:12
+que tienes cuando en el ascensor dentro del ascensor y
+45:17
+aquí te dice unas car unos valores por defecto.
+45:21
+y te hac un cálculo aplicado más características, ¿vale? Y aquí el
+45:24
+cálculo es similar, lo único que aquí depende de las características que has
+45:28
+puesto, pues te vas a calcular los precios de dos componentes, que aquí es
+45:31
+lo que habría que intentar es que que los componentes fuesen directamente ya
+45:36
+directamente precios de los materiales los materiales de venta, la sal de
+45:41
+compra, perdón, para que si esta parte tener una relación uno a uno y que
+45:45
+cuando más se modifique los precios de compra porque el proveedor lo venda más
+45:49
+caros ya te automáticamente se envíe también a refor y dig el precio de de
+45:52
+este material de de material de compra estantosa de que se modifique el de
+45:57
+precio de venta para los nuevos presupuestos, ¿vale? Y aquí, bueno, pues
+46:01
+creando el precio pues los precios que pueden ser de materiales o son de
+46:06
+materiales o también los el coste de montaje, montar un por ejemplo un
+46:09
+interruptor de stop pues interruptor son 36 € pero el eh las preocupa media hora,
+46:16
+que media hora al coste de hora son 17 horas y medio. Y aquí esto es poner una
+46:21
+puerta de rellano que lo que hemos puesto que son 6 horas 200 € sustituir
+46:27
+no tengo ni idea lo que significa son 1000 € un coste fijo después
+46:33
+estación de tensores tanto y después tiene unas variables deción de precio
+46:37
+para si ves que hay alguna cosa que no está configurada que para este ves que
+46:43
+no es que las puertas que en su día que que tenemos estud que montón su La sé yo
+46:49
+con aquello con con un acero que es la [ __ ] y o sea con un cemento que es la
+46:55
+[ __ ] de picar a tardar operar 5 horas más. Pues le pongo 5 horas más vale y
+47:00
+esas cinco y no solo eso, sino claro el picar esto me va a romper cuatro brocas
+47:04
+que me van a costar 25 € las brocas pues 25 € por así
+47:09
+tendríamos entonces tendríamos el coste bruto de el coste bruto, aplicaríamos el
+47:12
+coste de estructura por encima. Esto es un cálculo
+47:18
+que no me acuerdo era, pero era un incremento por algo. Después se aplicaba
+47:23
+el margen. Después tenía un tenía un un se aplicaba
+47:27
+un sobrecoste por defecto de de 40 € y esto daba un precio de tarifa.
+47:36
+Después recargo descuentos que pueden ser
+47:40
+y te da el total de precio de venta. Esto es un incremento de de los
+47:43
+administradores de finca. Los administradores de finca se
+47:47
+hacen un rappel para ellos. Entonces sobre sobre el importe se calcula el
+47:52
+porcentaje de rapel. Y esto es un un sobrecoste que lo aplicamos para a que
+47:57
+para temas de intereses, o sea, pesternos cuando si eh a partir de
+48:03
+centos importes los presupuestos se enviar a a que las se pueda, ¿cómo se
+48:09
+dice esto? los se financian por el Banco Sabadel, que hay un acuerdo entre Banco
+48:13
+de Banco Sabadel para que no le no le aplique un recargo
+48:18
+directamente al presupuesto al cliente, o sea, los intereses.
+48:22
+Pero si pero pero no lo aplican a nosotros, lo cual nosotros que hacemos
+48:25
+es subir ese pequeño recargo para compensar el corte.
+48:30
+Y esto nos da el total, el total de presupuesto y el IVA,
+48:35
+esto sería un 50, ¿vale?
+48:39
+Es más es más prezo en sí, pero por la cantidad de de antes que tiene, se va a
+48:45
+poner por el conocimiento que necesitas para
+48:50
+saber lo que tienes que poner manter cosa. Después tenemos los presupuestos
+48:54
+20 que esto 21 22 este es el más de todos. Esto lo hace el operario en calle
+49:00
+y lo que hace dice, "Yo vendo el a
+49:04
+perdón, seguramente lo habríis explicado al inicio, pues le habéis puesto números
+49:08
+a los presupuestos, 50 al tipo, sí, al tipo, para
+49:11
+diferenciarnos nosotros según la rama de negocio, o sea, me estoy inventando los
+49:14
+números en el material y no me lo sé. Vale, vale.
+49:17
+No, no hay una lógica, Manuel. Si si lo que va a preguntar si tiene lógica, no
+49:21
+no no es o si sí tenemos a ver el el nombre número material no tiene lógica,
+49:27
+pero si el concepto 10 20 50 sí tiene 10 los servicios, o sea, se
+49:34
+el mantenimiento mantenimiento bien de línea telefónica, del ascensor. El 20 es
+49:39
+la pequeña reparación que hace un técnico en calle, el 50 es la gran
+49:41
+reparación, o sea, es hace un presupuesto más complejo que ir al
+49:45
+equipo de reparaciones a hacerlo. lo hace el técnico cuando eh que va
+49:50
+haciendo va hacer el mantenimiento, aunque se le puede asignar también
+49:53
+porque es es una reparación pequeña porque a veces asionamos pero no el
+49:57
+flujo no conceptualmente no es ese. Y después tenemos el de 60 70 80 que es un
+50:01
+de obra nueva. El es instalar un equipo nuevo. El 60 es es instalar un equipo
+50:08
+con obra, el 70 es instalar un equipo sin obra y el 80 es instalar un equipo
+50:12
+que no es un ascensor. Lo tenemos diferenciado porque tiene unas
+50:15
+características diferentes. Eso es la conceptución actual y ahora no
+50:20
+me acuerdo. Acuerdo los números los códigos
+50:25
+productos va base material 20 me cojo uno cualquiera y así
+50:30
+y así no me invento los números y no me da error. Vale, yo me tengo que poner un
+50:34
+equipo, ¿vale? condiciones y esto me da un
+50:40
+precio de tarifa, tiene un precio de venta que no tiene no tiene ningún tipo
+50:43
+de escandal actualmente no tiene escandallado, o sea, no si hemos visto
+50:46
+el otro te calcula un coste de coste más coste de horas, coste de material, no sé
+50:50
+qué. Aquí en su día cuando se define dice, "Mira, esto me va a costar tanto.
+50:53
+Y el coste de venta es eso, eh, el coste de venta es tanto." Y entonces cada se
+50:58
+aplica y cuando y se va subiendo a cada a principio de año se se sube un
+51:02
+porcentaje de todos los precios, es deciro que hay algún material que no se
+51:05
+quiera subir o hay algún material que se quiera subir un más porque decimos más
+51:09
+caro, pero no va por aplic por por no va por por materiales más no
+51:16
+sé qué más no sé cuánto. Vale,
+51:20
+vale. Este es un esto es el concepto el concepto de venta
+51:25
+es venta manzanas 5 € producto lo más de
+51:31
+antes, ¿no? Y después tenemos el 10 que es el 2000.
+51:39
+Aquí vendemos un mantenimiento equipo.
+51:45
+Aquí vimos el tipo de equipo, la modalidad del contrato
+51:51
+y decir que y dura una 1 cu está y esto vale
+51:58
+el precio en el RP es manual totalmente condiciones. pones el PPSV PPSV
+52:07
+las validaciones de precio por debajo en todos cuando se graba
+52:11
+estos ya ya están en en plación en el en el con
+52:18
+6 horas por 20 con la venta normal porque los el CRM venderán 10 que pues
+52:25
+ellos los de me faltará el nombre RCH han establecido unos criterios para dar
+52:31
+precios porque ellos ellos sí que tienen tienen que dar un precio por defecto y
+52:34
+el eh y el 210 operario en callo, con lo cual tiene que tener el precio, lo cual
+52:38
+es han establecido con el sistema normal que viene se force una validación de una
+52:42
+valoración de precios para mantenimiento, ¿no?
+52:47
+Para mantenimiento y pequeña reparación el 20
+52:49
+y pequeña ahí la está pero ahí está montado desde
+52:52
+vento el producto A son 50 € Vale, o sea, vale, perfecto. Pero y eso
+52:58
+sabes en qué solución de Self lo tienen en Service Cloud.
+53:04
+Service cloud o field service. Field service.
+53:07
+Field service, ¿no, Adriana? Vale. Sí,
+53:10
+tienen Field Service. Okay. Sí, es la licencia más avanzada de Field
+53:15
+Service. Es F service Plus. Vale, y ya esto ya precer la validación
+53:27
+esa. Vale, ya está, ya os hecho un recorrido
+53:34
+por todos los presupuestos depuest la inversión. que eso no sé si tengo por
+53:39
+algú presupuesto impreso por algún lado, pero no que no porque los borro porque
+53:42
+pone un montón le ponen imágenos. Sí, yo justo iba a preguntar eso, o sea,
+53:47
+después de que se configure todo esto, ¿qué pasa? O sea, ¿en generáis un
+53:53
+contrato, un documento que alguien lo firma? Hay hay dos hay dos variantes, en
+53:59
+el 10 y en el y obra nueva. Primero se hace una oferta que es un documento más
+54:04
+sesgadito, que no tiene no tiene partid contractual con con
+54:09
+una información que se imprime y después se hace se hace el contrato que es un
+54:13
+documento que tiene tiene la clolística legal y primer el 60 de obra nueva. Esas
+54:21
+dos variantes son muy parecidos, pero el 10 es muy diferente.
+54:26
+Eh, estoy buscando a ver si tengo alguno
+54:29
+porque y estos contratos,
+54:35
+voy a buscar en estos contratos, ¿dónde se generan y
+54:38
+dónde viven después? A ver,
+54:42
+diferente. Los contratos no se generan, se imprimen.
+54:44
+Se imprimen.
+54:46
+Aquí no se ya tenéis unas unos templates y ya. Exacto. No,
+54:51
+exactamente los formatos depende de la información que tien simplemente una
+54:56
+forma u otra. Eh, a ver si me encuentro esto, ¿qué es? 310.
+55:05
+Vale, vale, esto sería una oferta
+55:15
+mantenimiento que lo están replicador documental, una inversión. Y y esto lo
+55:21
+están replicando de como oferta en el mantenimiento, lo están replicando la
+55:23
+gente de Rhoice. Vale, después me voy a
+55:30
+No sé si estoy eh una cosilla, perdonad. Eh, yo os
+55:40
+tengo que dejar el el la idea de de ver que hoy nos
+55:46
+tuviéramos viendo es es un poco que que veáis el cómo estamos organizados o cómo
+55:52
+estamos haciendo el tema de este los presupuestos, porque al final tenemos
+55:55
+que ir a una solución. Eh, lógicamente aquí hay un trabajo bastante importante
+56:00
+de definición, reestructuración, incluso reingeniería, ¿vale? Eh, nosotros
+56:06
+estamos abiertos a cualquier opción, es decir, no lógicamente hay un core que es
+56:12
+el negocio de mantenimiento, que son los contratos de de mantenimiento, el
+56:17
+negocio 10 y el 20, que que ese pues ya se va a implantar en SF y más o menos
+56:23
+está trabajado, pero a partir de ahí tenemos mucho trabajo realizar e sobre
+56:28
+todo en la parte 50 y y en los negocios de instalaciones, que el negocio de
+56:33
+instalación es lo que hablábamos Al principio es mucha tarea para realmente
+56:38
+el el luego el recurrente más bajo, pero bueno, habrá que tocarlo también, ¿vale?
+56:43
+Entonces, bueno, supongo que con esta idea luego con Dani ya hablaréis y
+56:47
+miraremos a ver el siguiente la siguiente reunión cómo se hace. Es que
+56:51
+yo me tengo que ir ahora. Sí, David. Oye, eh, nada, primero de
+56:55
+todo, agradeceros mucho, eh, bueno, la demo que nos habéis hecho, creo que ha
+56:59
+sido muy ilustrativa. No quería pasar por alto e el evento que tenemos mañana.
+57:04
+Mañana tenemos un evento que yo le compartí a Daniel, viene algún compañero
+57:08
+vuestro, creo que viene Sergio Utro. En este evento hay una sesión que es a
+57:12
+las a las 4:10 de la tarde que es específica de RLM, de nuestra solución,
+57:18
+¿vale? va a estar un cliente nuestro que es Vitrolife y va a estar contando pues
+57:22
+un poquito cómo ha sido la implementación y creo que si no me
+57:25
+equivoco, Adriana, van a hacer una un poquito de demo y van a mostrar cómo
+57:29
+trabajan ellos. Exacto.
+57:30
+Creo que sería super y vamos a enseñar bastante de esto. Ya
+57:34
+vamos a enseñar bastante de este producto y solución. Entonces estaría
+57:37
+super bien si pudieras venir. Son 40 minutos la sesión ahí. Está muy bien.
+57:42
+Y lo bueno es que es en creo que es al lado de Diagonal diagonal Mar, el centro
+57:46
+comercial Diagonal Mar. al lado de la oficina o muy cerquita.
+57:51
+Entonces, eh yo creo que si podéis hacer el esfuerzo os puede venir muy bien para
+57:55
+ver esa base, ¿no? Que luego ya trabajaremos con vosotros para hacer una
+57:59
+sesión específica a vuestro caso y que lo veáis reflejado tal y como, pues
+58:04
+bueno, nos habéis hecho la demo vosotros hoy. Entonces, e no sé cómo lo veis, os
+58:09
+puede encajar, os pasa la invitación. Intenta, pasa invitación. Yo voy a
+58:14
+intentar ir. Yo tengo un evento a las 6 que tengo que que estar, eh, si es 40
+58:19
+minutos me da tiempo. Sí, sí, sí. Podéis venir antes. Va a
+58:23
+haber también comida de picoteo y demás, o sea, que eh bienvenidos a la hora que
+58:28
+queráis, ¿vale? Vale. Simplemente que la sesión es esa hora.
+58:32
+Okay, perfecto. Pues a mí me lo mandas, Félix. No sé tú. Ya, eso lo decías con
+58:37
+Dani. Vale, a mí me lo mandas y intentas resistir. Vale, vemos mañana.
+58:41
+Vale, sí, sí. Perfecto. Una pregunta también antes de Bueno, no sé si tienes
+58:45
+que salir ya, pero quería preguntar yo os dejo, ¿vale? Félix cualquier cosa
+58:50
+y si no por Perfecto, perfecto, David, muchas
+58:53
+gracias. E bueno, Félix, nada, preguntarte número de de usuarios
+58:58
+actualmente de de esta herramienta que os habéis mostrado.
+59:04
+Eh, claro que están concido con el tema de no es tan fácil.
+59:12
+o idealmente, ¿cuántos os gustaría que que es que no sé,
+59:17
+pero a ver siamos en eh tendría que empezar aquí a jugar con saber cuánta
+59:22
+gente hay, no sé qué, porque
+59:27
+habéis dicho que el negocio 1020, que es el principal ya se puesto desde
+59:36
+Sí, vale.
+59:40
+y los pero luego habrá la gente de operaciones backofice
+59:43
+Sí, pero eso ya tienen licencia ahora mismo del
+59:49
+de CRM como y como tal. Vale,
+59:52
+vale. A ver si vamos a hacer, pero si hicimos gente
+59:59
+a ver esto está haciendo muy sin mirar, sin
+1:00:05
+raspar eliminar. Es por tener una idea, eh aproximada.
+1:00:09
+Gente que puede presupuestar, pues gente puede presupuestar. Estaremos
+1:00:14
+hablando de los comerciales. Eh, pongo porque no aplica
+1:00:22
+el tema deento marketing, operaciones
+1:00:26
+a los que es que se mezclan departamentos puestos.
+1:00:33
+No, no, aquí no va. Estar por aquí. de esto
+1:00:41
+administrativos de backofice instalaciones
+1:00:50
+administrativos estos administrativos ti tocar algo
+1:01:00
+territorial director administración comerciales
+1:01:04
+de operaciones ingeniero
+1:01:10
+operación de vantaje responsable de mantenimiento que es lo
+1:01:17
+que hacen ahora arriba
+1:01:31
+nuestro técnico comercial, ¿no? Técnico comercial.
+1:01:38
+Vale. ¿Cuánto me salen?
+1:01:45
+Hace sin raspar así me salen unos 50. Podía ser más o podía ser menos más, no
+1:01:54
+creo, pero es menos dependiendo de cómo respazar.
+1:01:57
+Pues ya también depende de la independencia que tengan si no si lo
+1:02:02
+pueden si lo pueden hacer los comerciales los responsables, pues
+1:02:06
+responsables no necesitarían licencia si necesitan personas gente detrás depende
+1:02:10
+si lo van a hacer todos los responsables o vamos a hacer solo a ver como ahora si
+1:02:14
+nos acercamos solo un grupo de responsables. Eso dependería
+1:02:19
+vale. Y lo otro que estaba mostrando era el presupuesto. Así esto es un
+1:02:21
+presupuesto, tiene una carátula, esto es, ¿vale? Es el 50 que por tiene una
+1:02:26
+una una una una de bla bla bla de marketing
+1:02:29
+y esta tiene vaya vaya [ __ ] de presupuesto he cogido.
+1:02:34
+Vaya [ __ ] presupuesto. que no han hecho han hecho un presupuesto con el
+1:02:37
+culo porque fíjate no pone colocación de plafund que antes hecho antes estos tí o
+1:02:42
+sea de verdad ad más que tiene hay un un punto han
+1:02:46
+puesto como texto y han puesto en porte en el porte manual a la ver de [ __ ] un
+1:02:49
+presupuesto decir valorarlo para que salga impresos que a veces la gente es
+1:02:54
+lo que no hay claro al final es esoo digo como tienes
+1:02:59
+la capacidad de tener texto libre para tienen que entrar un comentario un
+1:03:01
+comentario pues lo han usado han escrito y han puesto el precio manual vale donde
+1:03:05
+Tengo aquí de TW. No, este es esto no es personales. Voy a buscar otro
+1:03:09
+presupuesto que tenga que por importe conceptualmente
+1:03:13
+sea más visible. Eh, ¿dónde está? ¿Dónde está? ¿Dónde está? Yo tenía abierto
+1:03:19
+16. Lo he cerrado. Vale. Y esto ZC50.
+1:03:32
+Vale, venga, más aquí
+1:03:41
+los presupuestos. A ver,
+1:03:56
+vamos a ver antes de eso que no hay aquí condiciones. Vale, aquí han hecho un
+1:04:00
+presupuesto ya no es normal, no han hecho un tonto el que lo lea.
+1:04:05
+Vale, este sería. Vale, tendríamos la portada y después el comercial y aquí
+1:04:11
+dependiendo lo que han ido los puntos que vienen saliendo, pues sale lo ha
+1:04:15
+configurado que es grupo tractor y sale pues las características que se han
+1:04:19
+definido que tienen que salir impresas con algunas algunos algún punto puede
+1:04:22
+ser una variable que tiene que impreso de que sea impreso. Por ejemplo, voy a
+1:04:25
+poner aquí prolongación de x el método de vida útil componentes. poner por x
+1:04:30
+años útil porque hay una de las características ha puesto que son tres
+1:04:34
+que pones tres y te da un valor para cálculo y después hay alguno que tiene
+1:04:38
+una fotito imagen y aquí vamos teniendo pues más
+1:04:42
+coment más después tenemos
+1:04:48
+yo no sé si estás enseñando otra pantalla Félix porque seguimos viendo
+1:04:53
+SAP con la No te ha puesto, no te ha puesto, no me
+1:04:56
+a cambiar presupuesto, que esto es una castaña porque he puesto ventana y no no
+1:04:58
+me ha hecho ventana. No te está saliendo aquí un un imagen de una web que tiene
+1:05:02
+un pentro. No, no, no,
+1:05:05
+no. Espera, espera que espera que busque el esto. A ver,
+1:05:10
+yo me tengo que salir también en tres minutos. Sí, sí, no, tardo tardo dos
+1:05:14
+minutitos en A ver, genial.
+1:05:17
+¿Dónde está el dónde está el Meet? Aquí. Vale, voy a
+1:05:25
+hacer otra vez a compartir. Compartir, compartir pantalla
+1:05:30
+ventana. Si puesto ventana porque no me está marcando. Si puest
+1:05:37
+a ver compartir. Vale, veis ahora
+1:05:42
+sí, sí. Vale, es una castaña, he comparado
+1:05:46
+con compartir. Vale, a ver, lo que quiero es, mira, poiso rápido.
+1:05:52
+Presentación que aquí cabe la foto depende del producto, una pantalla ya
+1:05:56
+que simplemente marketing de esto. Qué buenos que somos. Aquí ya empiezan los
+1:06:01
+productos según lo que los que hayas puesto, pues se va configurando y alguna
+1:06:04
+de las líneas puede variar dependiendo de la característica que se ha puesto.
+1:06:08
+Esto esto lo hace SAP también, ¿no? No, SAP aquí, ¿qué es lo que hace? un
+1:06:12
+XML que lo envía un tercer programa para imprimirlo.
+1:06:15
+Este este programa, ¿cuál es? Planet 3.
+1:06:18
+¿Cuál? Planet 3. Planet 3. Vale,
+1:06:21
+pues si tenemos que empezar a poner imágencitas, podemos salir corriendo
+1:06:25
+totalmente. Vale. Y aquí ponemos los puntos de que
+1:06:28
+se han ido por supuestando con sus textos de correspondientes y sus
+1:06:31
+apartados dependiendo que se ha puesto apartado pues ahí unos totales
+1:06:37
+después unas formas de pago que son pone opción uno, opción dos, opción tres
+1:06:41
+dependiendo de las aquí como se ha puesto que la cibidad de interés por
+1:06:45
+Banco Sabadel una tabla de financiación del bancoel.
+1:06:49
+Y estas son las condiciones de venta, bla bla bla bla bla, que alguna puede
+1:06:51
+variarse vendiendo lo que se ha marcado, ¿no? Por ejemplo, si dices que haces un
+1:06:54
+descuento por contrapestación de 500 € eso que descuentas 500 € al cliente,
+1:06:59
+pero que el cliente en caso de irse tiene que pagar sus 500 € y entonces el
+1:07:02
+texto que tienes hasta 3 años para no no puede ser y esto resto presupuesto. Los
+1:07:09
+los contratos eh los montáis, el XML que viene con información input de
+1:07:17
+Sí, sí, pero la idea no es que lo haga el sistema, que se puede el sistema
+1:07:20
+nuevo hacerlo él que no usa un tercero. Exacto.
+1:07:27
+Bueno, dentro de dentro de Sforce estos documentos los creamos directamente y
+1:07:33
+quedan todos los campos personalizados registrados dentro de Selffor también
+1:07:37
+para notificaros y para gestionar la vida del contrato. Esto es algo que veo
+1:07:43
+que actualmente hacéis manualmente, los imprimís, los tenéis y y entiendo que
+1:07:49
+habrá un cerebro manual para gestionar estos contratos. si pasa algo, si no
+1:07:54
+pasa algo, pues miráis en vuestra base de datos entre SAP y el contrato y y
+1:07:59
+hacéis nuevas gestiones. tener todo esto digitalizado en una base de datos, que
+1:08:03
+también se pueda tener analíticas sobre ella, que tenga notificaciones,
+1:08:08
+eh que además todo esto sea automático en una en un único sitio, porque la
+1:08:12
+creación de estos documentos con las líneas, con la personalización, con las
+1:08:16
+cláusulas, con las líneas de producto, con los precios, etcétera, etcétera,
+1:08:20
+etcétera, es prácticamente un paso natural dentro de Sales Force después de
+1:08:24
+hacer la primera parte de presupuestación. Esto es algo que
+1:08:28
+vosotros también estaríais viendo a tener.
+1:08:30
+Es que es que no no sé exactamente a qué te refieres. O sea, no tenemos un
+1:08:33
+presupuesto, generar el documento y ya está.
+1:08:36
+Lo llevas para que el primer cliente y fuera. ¿Lo firmará o no lo firmará?
+1:08:41
+Sí. Eh, pero la generación del presupuesto ahora lo hacéis en este
+1:08:43
+programa. Eso se puede hacer dentro de Sesforce. Sí,
+1:08:48
+se puede hacer dentro de Sforce con el el presupuesto primero que sería el que
+1:08:53
+es un poquito más acotado, que ha hablado antes de ello, luego el que
+1:08:56
+sería un contrato ya marco con las cláusulas tanto legales como comerciales
+1:09:02
+ya más completo también se puede hacer dentro de SESBS y ese y esos contratos
+1:09:08
+que tendrán un 2 3 años y cláusulas tanto comerciales como precios se pueden
+1:09:13
+pueden estarían dentro de la cuenta y gestionando una cuenta para gestionar la
+1:09:20
+vida del contrato. Pero que está mezclando cosas, estamos mezclando
+1:09:22
+cosas. Una cosa es el contrato de mantenimiento, o sea, la acción
+1:09:26
+contractual que el cliente tiene con nosotros y nosotros prestamos un
+1:09:28
+servicio, que eso ya si que es un mantenimiento, ya lo tenemos gestionado,
+1:09:32
+ya lo tenemos gestionado. Y otra cosa es el documento contado, que es lo que
+1:09:35
+firma el cliente es un PDF, no tiene son cosas son dos cosas por separado. Ya la
+1:09:40
+gestión del del contratación y de vida del contrato y servicios que le
+1:09:44
+prestamos al cliente, ya está, ya estamos con el F service.
+1:09:48
+Ya está con F Service. y el
+1:09:52
+otro lo otro es generar un lo que genera es una orden de trabajo que se prestar
+1:09:56
+unos servicios. Es decir, la orden de trabajo tendrá
+1:09:59
+tiene que heredar los trabajos que tiene que realizar,
+1:10:02
+¿vale? O sea, sí, o sea, son un one time shot, ¿no? O sea, me refiero una
+1:10:08
+construcción de un nuevo ascensor eh con un presupuesto, se acepta, se firma, se
+1:10:13
+hace y no hay no queda nada más, ¿no? Esto temas de temas de temas de
+1:10:20
+garantía temas de garantía.
+1:10:22
+Claro, pero esa es parte sería un presupuesto de obra nueva. Tenemos aquí
+1:10:26
+la portada que también dependerá del tipo que estás presupuestando echas aquí
+1:10:30
+un producto u otro. V y aquí te sale como estamos haciendo una reforma puesa
+1:10:36
+pues pues te sale un un plan conceptual dependiendo diciendo que tenemos varias
+1:10:39
+fases, ¿vale? Aquí viene la gestión la parte de
+1:10:44
+gestión técnica donde hemos contactado al arquitecto que es un documento de
+1:10:46
+texto solamente de texto. Después la de obra civil que puede salir varias
+1:10:50
+páginas dependiendo de texto que también puede ser puede ser manual el texto
+1:10:54
+manual porque al final la lo de obra es más complicado. Y después viene el
+1:10:58
+ascensor. Hemos vendido el ascensor de ascensor y aquí te viene te pone el tipo
+1:11:01
+de ascensor que has perdido. Después las características que tiene por todo tipo
+1:11:04
+de cabina, las puertas que tiene, las puertas de cabina, puertas rellano y las
+1:11:08
+prestaciones que tiene incluidas. unas son por defecto entre los ascensores
+1:11:11
+siempre lo mismo y otros dependiendo de lo que has puesto y después y después
+1:11:15
+tienes otras opciones contratadas contratado algunas casuísticas estas
+1:11:20
+y después tiene un plano es un dibujo de dependiendo tipo de ascensor tiene las
+1:11:24
+características que tieneemos una base de datos de de imágenes que las ponen
+1:11:30
+eh después la como hemos puesto la cabina nos pone nos muestra la cabina
+1:11:35
+que hemos seleccionado y los colores los colores base que tienen porque no no Por
+1:11:39
+defecto no seleccionas el color. Es una cosa que se hace después ya las zomas de
+1:11:42
+finales igual que los tipos [ __ ] techos. Esto te sueña el tema del suelo, las
+1:11:50
+botoneras que hay. A ver, y estas opcionales porque te
+1:11:55
+puedes contestar posterior ahí. Bien. Y aquí según el ascensor que has comprado,
+1:12:00
+pues te explica un bla bla bla de marketing sobre el producto.
+1:12:05
+Te pones tres ascensores, solo sale una vez iguales, te sale una vez y si son
+1:12:08
+tres ascensores diferentes, pues te tarda porque ascensor. Después te pueden
+1:12:11
+la parte de contratación y esta parte de contratación, esta parte a partir de
+1:12:15
+aquí solo esto contr solo sale si es un
+1:12:20
+contrato, si no es un contrato, si es la oferta esta parte esto no sale porque no
+1:12:23
+se afirma te está informando. Sale lo mismo. Aquí te pondría la tabla,
+1:12:29
+pero no te saldría la parte de firma. Y a partir de aquí esto de observaciones
+1:12:36
+correspondientes que es un poquito diferente si es de de oferta si no el de
+1:12:40
+contrato y ya el resto son las cláusulas que
+1:12:43
+estas son ya las cláusulas que solo salen en contrato el que sí pues lo
+1:12:48
+mismo puede valear algunas dependiendo de y aquí la última final
+1:12:55
+esto sería el del 50 y ya con esto ya hemos hecho un
+1:13:02
+recorrido de con todos. Si tenéis alguna duda más.
+1:13:13
+Perfecto. Ahí, Manuel, no sé más preguntas,
+1:13:19
+¿no? Todo perfecto. La verdad que ha sido todo muy completo. Hay mucha, mucha
+1:13:24
+información para nosotros y sobre todo y luego que esto, este proceso enseñándoos
+1:13:31
+lo que podéis llegar a hacer en SFC y cómo pues también irá poco a poco.
+1:13:36
+Tampoco hace falta que, hombre, tendría podríamos recopilar más información,
+1:13:41
+pero yo creo que con una siguiente sesión donde ya haya una aproximación
+1:13:44
+por nuestra parte, vosotros entendáis también cómo funciona la parte de
+1:13:49
+Cellphones y cómo nuestra pieza puede encajar en vuestra situación actual,
+1:13:53
+empezaréis a priorizarnos, diréis, "Oye, pues esto no tiene más sentido, no tiene
+1:13:58
+menos sentido y y poco a O sea, que tampoco nos hace falta del tirón saberlo
+1:14:03
+todo porque eso sería muy complicado para todo el mundo. Con esto vamos más
+1:14:08
+que sobrado paraente para una para una demostración y una aproximación entre
+1:14:14
+entre vosotros y nosotros. Importante. Bueno, pues nada. Muy bien. Aquí lo que
+1:14:19
+sí que te iba a pedir es si me puedes facilitar vuestros emails para que os
+1:14:24
+pase la invitación del evento de la que del que hablaba. A ver si lo estoy
+1:14:29
+llamando de errador. ¿Qué es el David?
+1:14:33
+D errador. Errador. Sí. Vale, conador con H.
+1:14:38
+Ajá. Y yo no iré, o sea, que
+1:14:42
+ya está. Vale. O sea, d de Dinamarca errador todo
+1:14:45
+junto. Exacto. @c
+1:14:47
+@cend.com. Vale, perfecto.
+1:14:50
+Perfecto. Pues nada, esta parte ya va ya va Sergio.
+1:14:54
+Claro, exacto. Sergio también vieneento. Sí, sí, sí, sí.
+1:14:58
+Fantástico. Muy bien. Pues bueno, pues por nuestra parte yo creo que está todo.
+1:15:03
+Si os parece e recopilamos la información, lo analizamos y os decimos
+1:15:08
+algo lo antes posible para ya marcar una siguiente sesión. Vale.
+1:15:13
+Perfecto. Preguntarte también e tenéis alguna
+1:15:15
+fecha, alguna fecha marcada en el calendario de
+1:15:19
+oye, pues en tal día tenemos que tener aproximadamente unos precios, queremos
+1:15:24
+tom una decisión en septiembre. Eso te más Dani, creo que no, pero más Daniel.
+1:15:31
+Vale, vale. Venga, pues aprovecho que le felicito. Bueno, hoy no le preguntaré,
+1:15:34
+pero hoy solamente le felicitaré. Muy bien. Pues nada, oye, muchísimas gracias
+1:15:40
+por tu tiempo. Okay, perfecto.
+1:15:42
+Venga, un placer. Hasta luego. Chao. Y hasta ahora.
+1:15:46
+Luego. Muchas gracias. A ver.
