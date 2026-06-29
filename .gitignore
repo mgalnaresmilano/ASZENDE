@@ -1,0 +1,7 @@
+# Salesforce CLI cache
+.sfdx/
+.sf/
+
+# macOS
+.DS_Store
+**/.DS_Store
